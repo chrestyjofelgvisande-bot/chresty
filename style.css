@@ -1,0 +1,35 @@
+body {
+	background-color: Pink;
+	font-family: Arial, sans-serif
+	
+}
+
+h1{
+	text-align: center;
+	color: black;
+}
+
+h3{
+	text-align: center;
+	
+}
+
+h3 {
+	text-align: center;	
+{
+
+div{
+	background-color: pink;
+	display: flex;
+	width: 1000px;
+	margin:20px;
+	border-radius: 35px;
+}
+ button{
+	display: block;
+	background-color: purple;
+	margin: 20px auto;
+	padding: 20px;
+	border-radius: 35px;
+	cursor: pointer;
+}
